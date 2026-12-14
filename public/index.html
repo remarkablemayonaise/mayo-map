@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="icon" type="image/png" href="/mayocoin.png">
+
+<title>MayoCoin — Mapping the Mayo Way</title>
+
+<style>
+:root {
+  --bg: #f7f0df;
+  --fg: #3b2b1f;
+  --card: #fffaf0;
+  --bd: #dfcfad;
+  --ac: #d7a928;
+  --ac-dark: #b48616;
+  --ok: #39734a;
+  --er: #a94435;
+  --muted: #756653;
+  --note: #f1e3c5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.logo {
+  display: block;
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin: 0 auto 1rem;
+}
+
+h1 {
+  margin: .2rem 0 .4rem;
+  font-size: 2rem;
+  line-height: 1.15;
+}
+
+h2 {
+  margin: 0 0 .7rem;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: .65rem 0;
+}
+
+.intro {
+  max-width: 570px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--bd);
+  border-radius: 16px;
+  padding: 1.35rem;
+  margin-top: 1rem;
+  box-shadow: 0 3px 12px rgba(70, 50, 20, .06);
+}
+
+.steps {
+  margin: .5rem 0 0;
+  padding-left: 1.45rem;
+}
+
+.steps li {
+  margin: .8rem 0;
+}
+
+a {
+  color: var(--ac-dark);
+  font-weight: 650;
+}
+
+.note {
+  margin-top: 1rem;
+  padding: .85rem 1rem;
+  background: var(--note);
+  border-radius: 10px;
+  color: #5d4a32;
+}
+
+label {
+  display: block;
+  font-weight: 650;
+  margin: .9rem 0 .25rem;
+}
+
+input,
+select {
+  width: 100%;
+  padding: .65rem .7rem;
+  border: 1px solid var(--bd);
+  border-radius: 9px;
+  background: #fffdf7;
+  color: var(--fg);
+  font: inherit;
+}
+
+button {
+  margin-top: 1.2rem;
+  padding: .72rem 1.25rem;
+  border: 0;
+  border-radius: 9px;
+  background: var(--ac);
+  color: #2d220f;
+  font-weight: 750;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--ac-dark);
+  color: #fff;
+}
+
+#msg {
+  margin-top: 1rem;
+  font-weight: 650;
+}
+
+.ok {
+  color: var(--ok);
+}
+
+.er {
+  color: var(--er);
+}
+
+small {
+  color: var(--muted);
+}
+
+footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+footer a {
+  color: var(--ac-dark);
+}
+
+@media (max-width: 500px) {
+  main {
+    padding-top: 1.25rem;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  .logo {
+    width: 95px;
+    height: 95px;
+  }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+  <img
+    class="logo"
+    src="/mayocoin.png"
+    alt="MayoCoin logo"
+  >
+
+  <h1>Mapping the Mayo Way</h1>
+
+  <p class="intro">
+    Help map the galaxy with your spare computer power and earn MayoCoin
+    for your contribution.
+  </p>
+</header>
+
+<div class="card">
+  <h2>Getting started</h2>
+
+  <ol class="steps">
+    <li>
+      <strong>Create or join a BOINC account and join the MayoCoin team
+      on your chosen project.</strong>
+      There is a MayoCoin team on both
+      <a
+        href="https://milkyway.cs.rpi.edu/milkyway/team_display.php?teamid=179619"
+        target="_blank"
+        rel="noopener"
+      >MilkyWay@home</a>
+      and
+      <a
+        href="https://einsteinathome.org/community/teams/229675"
+        target="_blank"
+        rel="noopener"
+      >Einstein@Home</a>.
+      Use your Reddit or Discord username.
+    </li>
+
+    <li>
+      <strong>Download BOINC</strong> for your operating system from
+      <a
+        href="https://boinc.berkeley.edu/download.php"
+        target="_blank"
+        rel="noopener"
+      >boinc.berkeley.edu</a>,
+      then add your chosen project.
+    </li>
+
+    <li>
+      <strong>Start crunching!</strong>
+      Once you have joined the MayoCoin team, register your project
+      username and Stellar G address below.
+    </li>
+  </ol>
+
+  <div class="note">
+    <strong>Which project should I use?</strong><br>
+    MilkyWay@home is generally the better fit for CPU crunching,
+    while Einstein@Home is better suited to GPU crunching.
+    CPU crunchers are welcome on either project.
+  </div>
+</div>
+
+<div class="card">
+  <h2>Link your MayoCoin wallet</h2>
+
+  <p>
+    Choose your project, enter your BOINC username and provide your
+    Stellar G address. Your wallet must already have a MayoCoin trustline.
+  </p>
+
+  <div id="links"></div>
+
+  <label for="project">Project</label>
+  <select id="project"></select>
+
+  <label for="username">Project username</label>
+  <input
+    id="username"
+    autocomplete="off"
+    maxlength="64"
+    placeholder="Your BOINC username"
+  >
+
+  <label for="address">Stellar address (G…)</label>
+  <input
+    id="address"
+    autocomplete="off"
+    spellcheck="false"
+    placeholder="GABC…"
+  >
+
+  <small>
+    Your Stellar wallet must already have a trustline to MayoCoin.
+  </small>
+
+  <br>
+
+  <button id="go">Check &amp; register</button>
+
+  <div id="msg" role="status"></div>
+</div>
+
+<footer>
+  <a
+    href="https://mayocoin.cu.ma/"
+    target="_blank"
+    rel="noopener"
+  >MayoCoin main website</a>
+  · MayoCoin · Mapping the Mayo Way
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+
+const msg = (text, cls) => {
+  $("msg").textContent = text;
+  $("msg").className = cls;
+};
+
+fetch("/api/projects")
+  .then(r => r.json())
+  .then(ps => {
+    $("project").innerHTML = ps
+      .map(p => `<option value="${p.id}">${p.label}</option>`)
+      .join("");
+
+    $("links").innerHTML =
+      "<small>Team pages: " +
+      ps.map(p =>
+        `<a href="${p.url}" target="_blank" rel="noopener">${p.label}</a>`
+      ).join(" · ") +
+      "</small>";
+  })
+  .catch(() => {
+    msg("Could not load the project list.", "er");
+  });
+
+$("go").onclick = async () => {
+  msg("Checking…", "");
+
+  try {
+    const r = await fetch("/api/register", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        project: $("project").value,
+        username: $("username").value,
+        address: $("address").value
+      })
+    });
+
+    const d = await r.json();
+
+    if (d.ok) {
+      msg(
+        d.created
+          ? "Registered — welcome aboard!"
+          : "Already registered.",
+        "ok"
+      );
+    } else {
+      msg(d.error || "Something went wrong.", "er");
+    }
+  } catch (e) {
+    msg("Network error.", "er");
+  }
+};
+</script>
+
+</main>
+</body>
+</html>

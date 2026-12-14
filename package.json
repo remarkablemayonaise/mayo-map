@@ -1,0 +1,12 @@
+{
+  "name": "mayo-signup",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "mongodb": "^6.8.0",
+    "@stellar/stellar-sdk": "^12.3.0"
+  }
+}
